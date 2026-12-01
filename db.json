@@ -17,6 +17,36 @@
       "nome": "Natanael França de Lima",
       "email": "natanael.f.lima@aluno.senai.br",
       "senha": "12345"
+    },
+    {
+      "id": "3FEBBmfC3QQ",
+      "nome": "Natanael França de Lima",
+      "email": "natanael.f.lima@aluno.senai.br",
+      "senha": "1234"
+    },
+    {
+      "id": "a66fr8WrUeY",
+      "nome": "Joao n",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "GCoH7VcF2EA",
+      "nome": "João Andrê",
+      "email": "joao.a.souza@aluno.senai.br",
+      "senha": "guloso42"
+    },
+    {
+      "id": "3WUFFfYAUUQ",
+      "nome": "Natanael França de Lima",
+      "email": "natanael.f.lima@aluno.senai.br",
+      "senha": "12344"
+    },
+    {
+      "id": "dp6uC_fdDZQ",
+      "nome": "Natanael França de Lima",
+      "email": "natanael.f.lima@aluno.senai.br",
+      "senha": "123456"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
